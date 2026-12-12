@@ -1,0 +1,3 @@
+# Shared by all Liberty Solutions agents.
+# Unrestricted networking: Market Research, Risk and Marketing must read any public website.
+config: {type: cloud, networking: {type: unrestricted}}
